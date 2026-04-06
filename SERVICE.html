@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Makeup Website</title>
+
+<!-- Google Fonts -->
+
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #ffffff;
+    
+    
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ef437c;
+}
+
+.logo span {
+    margin-right: 6px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #e91e63;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('n1.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    line-height: 1.1;
+       color: #f6f6f6;
+}
+
+.hero h1 span {
+    display: block;
+    color: #ff4fa3;
+    font-style: italic;
+}
+
+.hero p {
+    margin: 20px auto;
+    max-width: 600px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background: white;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+/* SERVICES */
+.services {
+    padding: 60px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.price {
+    margin-top: 20px;
+    color: #ff4fa3;
+    font-weight: bold;
+}
+
+.book {
+    float: right;
+    cursor: pointer;
+}
+.social {
+    position: absolute;
+    top: 160%;
+    left: 52%;
+    text-align: center;
+    transform: translate(-60%, -50%);
+    list-style: none;
+
+}
+
+.social {
+  display: flex; /* Makes the list items sit in a row */
+  flex-direction: row;
+  gap: 15px; /* Adds space between the items */
+  list-style: none; /* Removes bullet points */
+  padding: 0;
+}
+
+.social li {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centers the icon horizontally */
+    width: 50px;
+    height: 50px; /* Equal dimensions for a circle */
+    margin: 0; /* Reset margin, using gap instead */
+    background-color: #ffffff; /* Pink background */
+    border-radius: 50%; /* Makes it a circle */
+    color: #ff00a6;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 1060;
+}
+
+.social li:hover {
+   transform: scale(1.1); 
+   background-color: #db71b9; /* Darker pink on hover */
+}
+
+.icon {
+    color: rgb(255, 0, 128); /* White icons */
+    width: auto; /* Allows the circle to constrain the size */
+    text-align: center;
+    font-size: 24px;
+}
+
+.title {
+    font-size: 49px;
+    font-weight: bold;
+}
+h1{
+    color:#000000;
+}
+.project-note {
+    position: fixed;
+    bottom: -30px; /* lifted higher from bottom */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(4, 4, 4, 0.413); /* dark transparent */
+    backdrop-filter: blur(5px); /* blur effect */
+    color: #fff;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-align: center;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+    width: 280px;
+    
+    
+}
+
+/* DISPLAY TEXT (replaces button) */
+.info-text {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #ff93c7;
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    backdrop-filter: blur(5px);
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo"><span>✦</span> Makeup</div>
+    <ul>
+        <li><a href="index.html.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="SERVICE.html">Service</a></li>
+        <li><a href="product.html">Products ▼</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Makeup That <span>Keeps Up</span></h1>
+        <p>
+            Elevate your natural beauty with our premium makeup artistry services.
+            From bridal elegance to editorial glamour, we create looks that last.
+        </p>
+
+        </div>
+    </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+        <div class="card-content">
+            <h3>Bridal Makeup</h3>
+            <p>Flawless, long-lasting looks for your special day. Includes trial sessions and touch-up kits.</p>
+            <div class="price">₱250/session </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1583001809873-a128495da465">
+        <div class="card-content">
+            <h3>Editorial & Fashion</h3>
+            <p>High-fashion looks for photoshoots, runways, and magazine covers.</p>
+            <div class="price">₱180/hour</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796">
+        <div class="card-content">
+            <h3>Special Events</h3>
+            <p>Glamorous makeup for galas, proms, and parties.</p>
+            <div class="price">₱120/session </div>
+        </div>
+    </div>
+
+</section>
+
+
+</body>
+</html>
+    <meta charset="UTF-8">
+    <title>Social Media List</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<ul class="social">
+    <li style>
+        <span class="icon"><i class="fa fa-facebook"></i></span>
+    </li>
+
+    <li style>
+        <span class="icon"><i class="fa fa-twitter"></i></span>
+    </li>
+
+    <li style>
+        <span class="icon"><i class="fa fa-whatsapp"></i></span>
+
+    </li>
+
+    <li style>
+        <span class="icon"><i class="fa fa-instagram"></i></span>
+    
+    </li>
+    
+<div class="project-note">This website is for project purposes only.</div>
+
+</body>
+</html>
